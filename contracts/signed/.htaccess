@@ -1,0 +1,4 @@
+<IfModule mod_headers.c>
+    Header onsuccess unset Cache-Control
+    Header always set Cache-Control "private, no-store, max-age=0"
+</IfModule>

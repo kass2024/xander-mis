@@ -651,11 +651,9 @@ disciplinary action, including termination.
       /* ---------- STEP 3: OPEN PDF ---------- */
       setMessage('Contract signed. Opening PDF…', 'green');
 
-     window.open(
-  '/contracts/signed/contract_<?= (int)$admin["id"] ?>.pdf',
-  '_blank'
-);
-
+      const pdfUrl = new URL('../contracts/signed/contract_<?= (int)$admin["id"] ?>.pdf', window.location.href);
+      pdfUrl.searchParams.set('v', String(Date.now()));
+      window.open(pdfUrl.href, '_blank', 'noopener');
 
       // Optional UI refresh
       setTimeout(() => location.reload(), 1500);

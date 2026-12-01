@@ -1,5 +1,8 @@
 # --- User-requested paths ---
-/admin/
+/admin/*
+!/admin/contract.php
+!/admin/contracts-admin.php
+!/admin/sign-contract.php
 /pdfs/
 /PHPMailer/
 /templates/
@@ -16,6 +19,7 @@ parrot/.env
 # Apache
 .htaccess
 **/.htaccess
+!/contracts/signed/.htaccess
 
 # Database credentials — db.php is tracked for cPanel deploy (secrets stay in cPanel .env when set)
 helpers/db.php
