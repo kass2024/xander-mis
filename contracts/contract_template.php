@@ -442,6 +442,7 @@ disciplinary action, including termination.
     <?php endif; ?>
   </div>
 
+  <?php if (!$isPdf): ?>
   <!-- =========================
        EMPLOYEE SIGNATURE
   ========================== -->
@@ -460,23 +461,19 @@ disciplinary action, including termination.
         </strong>
       </p>
 
-      <?php if (empty($isPdf)): ?>
-        <!-- FINAL SIGN ACTION -->
-        <form method="POST"
-              action="sign-contract.php"
-              onsubmit="return confirm(
-                'This action will permanently sign this contract and generate a final PDF. Continue?'
-              );">
+      <!-- FINAL SIGN ACTION -->
+      <form method="POST"
+            action="sign-contract.php"
+            onsubmit="return confirm(
+              'This action will permanently sign this contract and generate a final PDF. Continue?'
+            );">
 
-          <button type="submit" class="btn btn-success">
-            Finalize & Sign Contract
-          </button>
-        </form>
-      <?php endif; ?>
+        <button type="submit" class="btn btn-success">
+          Finalize & Sign Contract
+        </button>
+      </form>
 
     <?php else: ?>
-
-      <?php if (empty($isPdf)): ?>
       <!-- SIGNATURE CREATION -->
       <div class="signature-card">
 
@@ -513,12 +510,10 @@ disciplinary action, including termination.
         <p id="signMsg" class="notice" style="margin-top:10px"></p>
 
       </div>
-      <?php else: ?>
-        <p class="notice">Employee signature pending.</p>
-      <?php endif; ?>
 
     <?php endif; ?>
   </div>
+  <?php endif; ?>
 </div>
 
 
