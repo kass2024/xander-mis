@@ -26,11 +26,14 @@ if ($isPdf && file_exists($letterheadPath)) {
 }
 
 
-/* Employer signature / stamp */
-require_once __DIR__ . '/../includes/contract_branding.php';
-xander_contract_ensure_branding_assets();
-$employerSignaturePath = xander_contract_employer_signature_path();
-$employerSignatureBase64 = xander_contract_branding_data_uri($employerSignaturePath);
+/* Employer stamp for the signing screen. */
+$employerSignatureBase64 = '';
+if (!$isPdf) {
+    require_once __DIR__ . '/../includes/contract_branding.php';
+    xander_contract_ensure_branding_assets();
+    $employerSignaturePath = xander_contract_employer_signature_path();
+    $employerSignatureBase64 = xander_contract_branding_data_uri($employerSignaturePath);
+}
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -437,7 +440,7 @@ disciplinary action, including termination.
 
     <?php if (!empty($employerSignatureBase64)): ?>
       <img src="<?= $employerSignatureBase64 ?>" alt="Employer Signature">
-    <?php else: ?>
+    <?php elseif (!$isPdf): ?>
       <p class="notice">Employer signature on file.</p>
     <?php endif; ?>
   </div>
