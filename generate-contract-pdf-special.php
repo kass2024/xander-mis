@@ -456,16 +456,12 @@ a {
 <h3>1.1 The Consultant</h3>
 
 <p>
-    <strong>Parrot Canada Visa Consultant Company Ltd.</strong><br>
-    Registered Address: Gasanze Cell, Nduba Sector, Gasabo District, Kigali – Rwanda<br>
+    <strong>Xander Global Scholars Ltd.</strong><br>
+    Registered Address: Kigali – Rwanda<br>
     Email:
-    <a href="mailto:infos@visaconsultantcanada.com">infos@visaconsultantcanada.com</a>
-    &amp;
-    <a href="mailto:infos@visaconsultantcanada.ca">infos@visaconsultantcanada.ca</a><br>
+    <a href="mailto:info@xanderglobalscholars.com">info@xanderglobalscholars.com</a><br>
     Website:
-    <a href="https://www.visaconsultantcanada.com">www.visaconsultantcanada.com</a>
-    &amp;
-    <a href="https://www.visaconsultantcanada.ca">www.visaconsultantcanada.ca</a>
+    <a href="https://www.xanderglobalscholars.com">www.xanderglobalscholars.com</a>
 </p>
 
 <!-- =========================

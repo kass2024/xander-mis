@@ -87,17 +87,17 @@ $studyHtml = '<ul><li><strong>Destination Country:</strong> South Korea</li></ul
 ===================================================== */
 $mail = new PHPMailer(true);
 $mail->isSMTP();
-$mail->Host       = 'visaconsultantcanada.ca';
+$mail->Host       = 'xanderglobalscholars.com';
 $mail->SMTPAuth   = true;
-$mail->Username   = 'infos@visaconsultantcanada.ca';
+$mail->Username   = 'infos@xanderglobalscholars.com';
 $mail->Password   = 'Petero@1981';
 $mail->SMTPSecure = PHPMailer::ENCRYPTION_SMTPS;
 $mail->Port       = 465;
 
 $mail->CharSet = 'UTF-8';
 $mail->isHTML(true);
-$mail->setFrom('infos@visaconsultantcanada.ca', 'Visa Consultant Canada');
-$mail->addAddress('infos@visaconsultantcanada.ca');
+$mail->setFrom('infos@xanderglobalscholars.com', 'Xander Global Scholars');
+$mail->addAddress('infos@xanderglobalscholars.com');
 $mail->addAddress('ukpi2023@gmail.com');
 $mail->addAddress('ujeanmethode@gmail.com');
 $mail->Subject = "Korean Application Submitted – {$studentName}";
@@ -214,16 +214,16 @@ if ($studentEmail !== '') {
 
     $mail = new PHPMailer(true);
     $mail->isSMTP();
-    $mail->Host       = 'visaconsultantcanada.ca';
+    $mail->Host       = 'xanderglobalscholars.com';
     $mail->SMTPAuth   = true;
-    $mail->Username   = 'infos@visaconsultantcanada.ca';
+    $mail->Username   = 'infos@xanderglobalscholars.com';
     $mail->Password   = 'Petero@1981';
     $mail->SMTPSecure = PHPMailer::ENCRYPTION_SMTPS;
     $mail->Port       = 465;
 
     $mail->CharSet = 'UTF-8';
     $mail->isHTML(true);
-    $mail->setFrom('infos@visaconsultantcanada.ca', 'Visa Consultant Canada');
+    $mail->setFrom('infos@xanderglobalscholars.com', 'Xander Global Scholars');
     $mail->addAddress($studentEmail, $studentName);
     $mail->Subject = 'Your Korean Application Has Been Submitted';
 

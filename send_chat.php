@@ -135,7 +135,7 @@ if ($userId && $message) {
             $data = [
                 "model" => "gpt-3.5-turbo",
                 "messages" => [
-                    ["role" => "system", "content" => "You are a helpful student support assistant for Parrot Canada Visa Consultant. Never ask about payments. If you do not know the answer, reply politely: 'I will notify a human to help you.'"],
+                    ["role" => "system", "content" => "You are a helpful student support assistant for Xander Global Scholars. Never ask about payments. If you do not know the answer, reply politely: 'I will notify a human to help you.'"],
                     ["role" => "user", "content" => $message]
                 ],
                 "max_tokens" => 150

@@ -605,7 +605,7 @@ try {
          <p><strong>Intended Degree:</strong> ".htmlspecialchars($reg['intended_degree'])." — ".htmlspecialchars($reg['field_of_study'])."</p>
          <p><strong>Fees:</strong> Registration ".htmlspecialchars((string)$reg['registration_fees'])." | Tuition ".htmlspecialchars((string)$reg['tuition_fees'])."</p>
          <p><strong>Scholarship:</strong> ".htmlspecialchars($reg['scholarship']).($reg['scholarship_institution'] ? " (".htmlspecialchars($reg['scholarship_institution']).")" : "")."</p>
-         <p><strong>Referred by Parrot:</strong> ".htmlspecialchars($reg['referred_by_parrot']).($reg['ref_institution'] ? " (".htmlspecialchars($reg['ref_institution']).")" : "")."</p>"
+         <p><strong>Referred by Xander:</strong> ".htmlspecialchars($reg['referred_by_parrot']).($reg['ref_institution'] ? " (".htmlspecialchars($reg['ref_institution']).")" : "")."</p>"
          . ($att['note'] ? "<pre style='background:#f8f9fa;padding:10px;border:1px solid #e5e7eb;border-radius:6px'>".htmlspecialchars($att['note'])."</pre>" : "")
          . "<h4>Files</h4>{$filesListHtml}";
 

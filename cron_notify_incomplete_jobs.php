@@ -73,7 +73,7 @@ while ($admin = $admins->fetch_assoc()) {
         $mail->SMTPSecure = PHPMailer::ENCRYPTION_SMTPS;
         $mail->Port       = 465;
 
-        $mail->setFrom('admission@visaconsultantcanada.com', 'Parrot-Canada');
+        $mail->setFrom('admission@visaconsultantcanada.com', 'Xander Global Scholars');
         $mail->addAddress($adminEmail, $adminName);
 
         $mail->isHTML(true);
@@ -85,7 +85,7 @@ while ($admin = $admins->fetch_assoc()) {
                 $jobListHTML
                 <p>Please log in to the system and update or complete them as soon as possible.</p>
                 <p style='margin-top:20px;'>Best regards,<br>
-                <strong>Parrot Canada Admin System</strong></p>
+                <strong>Xander Global Scholars Admin System</strong></p>
             </div>
         ";
 

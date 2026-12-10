@@ -15,7 +15,7 @@ function trigger_async_email(int $applicationId): void
         return;
     }
 
-    $url = 'https://mis.visaconsultantcanada.com/send_application_email_korea.php';
+    $url = 'https://xanderglobalscholars.com/send_application_email_korea.php';
 
     $payload = http_build_query([
         'application_id' => $applicationId,

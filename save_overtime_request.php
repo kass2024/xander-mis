@@ -190,7 +190,7 @@ try {
 
         <hr>
         <small>
-            Generated automatically by Parrot MIS Overtime System
+            Generated automatically by Xander MIS Overtime System
         </small>
     ";
 

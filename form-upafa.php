@@ -264,7 +264,7 @@
               </div>
             </div>
             <div class="cell">
-              <label class="me-2">Referred by Partner Parrot Canada Visa Consultant Co. Ltd?</label>
+              <label class="me-2">Referred by Partner Xander Global Scholars Ltd?</label>
               <div class="inline-yn">
                 <div class="form-check form-check-inline">
                   <input class="form-check-input" type="radio" name="referred_by_parrot" id="ref_yes" value="Yes">

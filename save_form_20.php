@@ -134,7 +134,7 @@ if ($stmt->execute()) {
       $adminMail->SMTPSecure = PHPMailer::ENCRYPTION_SMTPS;
       $adminMail->Port = 465;
       $adminMail->setFrom('academic@visaconsultantcanada.com
-', 'Parrot Canada');
+', 'Xander Global Scholars');
       $adminMail->addAddress('academic@visaconsultantcanada.com
 ');
       $adminMail->isHTML(true);
@@ -156,13 +156,13 @@ if ($stmt->execute()) {
         $studentMail->Password = getenv('SMTP_PASSWORD') ?: 'Petero@1981';
         $studentMail->SMTPSecure = PHPMailer::ENCRYPTION_SMTPS;
         $studentMail->Port = 465;
-        $studentMail->setFrom('academic@visaconsultantcanada.com', 'Parrot Canada');
+        $studentMail->setFrom('academic@visaconsultantcanada.com', 'Xander Global Scholars');
         $studentMail->addAddress($email, $studentName);
         $studentMail->isHTML(true);
         $studentMail->Subject = "Confirmation of I-20 Request Submission";
         $studentMail->Body = "<p>Dear $studentName,</p>
                               <p>We have received your I-20 request and will begin reviewing it shortly.</p>
-                              <p>Thank you,<br>Parrot Canada Visa Consultant Team</p>";
+                              <p>Thank you,<br>Xander Global Scholars Team</p>";
         $studentMail->send();
       }
     } catch (Exception $e) {

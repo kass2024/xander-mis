@@ -102,7 +102,7 @@ $mail->Username = 'admission@visaconsultantcanada.com';
 $mail->Password = getenv('SMTP_PASSWORD') ?: 'Petero@1981';
 $mail->SMTPSecure = PHPMailer::ENCRYPTION_SMTPS;
 $mail->Port = 465;
-$mail->setFrom('admission@visaconsultantcanada.com', 'Parrot Canada');
+$mail->setFrom('admission@visaconsultantcanada.com', 'Xander Global Scholars');
 $mail->addAddress('admission@visaconsultantcanada.com');
 $mail->addAddress('methode@visaconsultantcanada.com');
 //$mail->addAddress('partners@ieu.edu.ua');
@@ -152,13 +152,13 @@ $mail->Body = $body;
         $studentMail->Password = getenv('SMTP_PASSWORD') ?: 'Petero@1981';
         $studentMail->SMTPSecure = PHPMailer::ENCRYPTION_SMTPS;
         $studentMail->Port = 465;
-        $studentMail->setFrom('admission@visaconsultantcanada.com', 'Parrot Canada');
+        $studentMail->setFrom('admission@visaconsultantcanada.com', 'Xander Global Scholars');
         $studentMail->addAddress($studentData['email'], $studentData['name']);
         $studentMail->isHTML(true);
         $studentMail->Subject = "Your Malta Application Was Received";
         $studentMail->Body = "<p>Dear <strong>{$studentData['name']}</strong>,</p>
             <p>Thank you for submitting your application to our Malta Campus. Your Application ID is <strong>$lastId</strong>.</p>
-            <p>We will review your application and contact you shortly.</p><p>Best regards,<br>Parrot Canada Team</p>";
+            <p>We will review your application and contact you shortly.</p><p>Best regards,<br>Xander Global Scholars Team</p>";
         $studentMail->send();
 
         echo "<div style='text-align:center; font-family: Arial;'>

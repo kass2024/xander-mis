@@ -244,7 +244,7 @@ $uni_html
 $extra_html
 
 <hr>
-<p style='font-size:12px;color:#777;'>Generated automatically by Parrot MIS Smart Allocation System</p>
+<p style='font-size:12px;color:#777;'>Generated automatically by Xander MIS Smart Allocation System</p>
 ";
 
 $pdf->loadHtml($html);
@@ -284,7 +284,7 @@ try {
         Hello <strong>$staff_name</strong>,<br><br>
         Please find attached your updated responsibility sheet.<br><br>
         Regards,<br>
-        <strong>Parrot MIS</strong>
+        <strong>Xander MIS</strong>
     ";
 
     $mail->addAttachment($pdf_path);

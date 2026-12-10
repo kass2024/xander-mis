@@ -9,7 +9,7 @@ use PHPMailer\PHPMailer\Exception;
 
 // CONFIG
 $adminEmail = 'admission@visaconsultantcanada.com';
-$adminName = 'Parrot-Canada';
+$adminName = 'Xander Global Scholars';
 
 // Find conversations where AI said "notify a human" in last 15 mins
 $query = "
@@ -40,7 +40,7 @@ while ($row = $result->fetch_assoc()) {
         $mail->Password = getenv('SMTP_PASSWORD') ?: 'Petero@1981';
         $mail->SMTPSecure = PHPMailer::ENCRYPTION_SMTPS;
         $mail->Port = 465;
-        $mail->setFrom('admission@visaconsultantcanada.com', 'Parrot-Canada');
+        $mail->setFrom('admission@visaconsultantcanada.com', 'Xander Global Scholars');
         $mail->addAddress($adminEmail);
         $mail->isHTML(true);
         $mail->CharSet = 'UTF-8';
@@ -58,7 +58,7 @@ while ($row = $result->fetch_assoc()) {
                   style='display:inline-block; padding:10px 15px; background:#0c3c78; color:#fff; text-decoration:none; border-radius:5px;'>
                   💬 Go to Admin Chat Panel
                </a></p>
-            <p style='margin-top:15px; font-size:12px; color:#666;'>Parrot Canada Visa Consultant System</p>
+            <p style='margin-top:15px; font-size:12px; color:#666;'>Xander Global Scholars System</p>
         </div>";
 
         $mail->send();

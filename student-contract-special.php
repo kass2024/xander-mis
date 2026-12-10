@@ -440,7 +440,7 @@ button {
 <div class="xgs-contract-hero">
   <span class="xgs-hero-eyebrow">Visa Consultancy Agreement</span>
   <h1 class="xgs-hero-title">International Student Admission &amp; Visa Consultancy</h1>
-  <p class="xgs-hero-sub">Parrot Canada Visa Consultant Company Ltd – Professional Admission &amp; Visa Services</p>
+  <p class="xgs-hero-sub">Xander Global Scholars Ltd – Professional Admission &amp; Visa Services</p>
   <div class="xgs-hero-meta">
     <span>🎓 Student Admission</span>
     <span>🛂 Visa Consultancy</span>
@@ -507,16 +507,12 @@ button {
     1.1 The Consultant
   </p>
 <p>
-  <strong>Parrot Canada Visa Consultant Company Ltd.</strong><br>
-  Registered Address: Gasanze Cell, Nduba Sector, Gasabo District, Kigali – Rwanda<br>
+  <strong>Xander Global Scholars Ltd.</strong><br>
+  Registered Address: Kigali – Rwanda<br>
   Email:
-  <a href="mailto:infos@visaconsultantcanada.com">infos@visaconsultantcanada.com</a>
-  &amp;
-  <a href="mailto:infos@visaconsultantcanada.ca">infos@visaconsultantcanada.ca</a><br>
+  <a href="mailto:info@xanderglobalscholars.com">info@xanderglobalscholars.com</a><br>
   Website:
-  <a href="https://www.visaconsultantcanada.com">www.visaconsultantcanada.com</a>
-  &amp;
-  <a href="https://www.visaconsultantcanada.ca">www.visaconsultantcanada.ca</a>
+  <a href="https://www.xanderglobalscholars.com">www.xanderglobalscholars.com</a>
 </p>
 
 

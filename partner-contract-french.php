@@ -590,12 +590,12 @@ entre :
   </div>
 </div>
 
-<p style="font-size:16px; font-weight:700; margin-bottom:8px;">1.2 Parrot Canada Visa Consultant Co. Ltd</p>
+<p style="font-size:16px; font-weight:700; margin-bottom:8px;">1.2 Xander Global Scholars Ltd</p>
 <p>
-<strong>Parrot Canada Visa Consultant Co. Ltd.</strong><br>
+<strong>Xander Global Scholars Ltd.</strong><br>
 Dr Jean Pierre Twajamahoro<br>
 Propriétaire & Directeur Général<br>
-Adresse courriel: infos@visaconsultantcanada.ca<br>
+Adresse courriel: info@xanderglobalscholars.com<br>
 Téléphone: +1 (438) 290-6688<br>
 Adresse au Rwanda: Rwanda - Kigali<br>
 Town Center Building (near Simba Supermarket),<br>
@@ -658,7 +658,7 @@ Aider à la préparation des candidatures<br>
 Fournir un accompagnement avant le départ<br>
 Maintenir la communication avec les candidats</p>
 
-<p><strong>5.2 Parrot Canada Visa Consultant Co. Ltd</strong><br>
+<p><strong>5.2 Xander Global Scholars Ltd</strong><br>
 (Représentée par Dr Jean Pierre Twajamahoro, Propriétaire & Directeur Général)<br>
 Effectuer l'évaluation initiale des documents et de l'éligibilité<br>
 Aider à la sélection des universités/établissements<br>
@@ -673,7 +673,7 @@ Fournir un accompagnement après l'arrivée si nécessaire</p>
 
 <h3>6. Dispositions Financières</h3>
 <p>Chaque partie conserve le droit de facturer ses propres frais de service aux étudiants selon ses politiques internes.</p>
-<p>Parrot Canada Visa Consultant Co. Ltd s'engage à payer des frais de service d'application à Nom de l'Entreprise dès l'émission d'une lettre d'admission officielle.</p>
+<p>Xander Global Scholars Ltd s'engage à payer des frais de service d'application à Nom de l'Entreprise dès l'émission d'une lettre d'admission officielle.</p>
 <p>Les frais convenus pour application sont :</p>
 <ul>
 <li> Canada : 125 CAD par étudiant</li>
@@ -751,10 +751,10 @@ Arbitrage si nécessaire</p>
   </div>
 </div>
 
-<p><strong>Parrot Canada Visa Consultant Co. Ltd</strong><br>
+<p><strong>Xander Global Scholars Ltd</strong><br>
 Dr Jean Pierre Twajamahoro<br>
 Propriétaire & Directeur Général<br>
-Adresse courriel: infos@visaconsultantcanada.ca<br>
+Adresse courriel: info@xanderglobalscholars.com<br>
 Téléphone: +1 (438) 290-6688<br>
 294 Rue Vezina App 202; Lasalle, Quebec H8R 3M9</p>
 
@@ -789,7 +789,7 @@ Date : <input type="date" id="sig_signed_date" style="width:60%; border:none; bo
 </div>
 
 <div>
-<p style="font-weight:700;margin-bottom:18px;font-size:16px;">Pour Parrot Canada Visa Consultant Co. Ltd</p>
+<p style="font-weight:700;margin-bottom:18px;font-size:16px;">Pour Xander Global Scholars Ltd</p>
 <div style="margin-bottom:18px;">
 Nom : Dr Jean Pierre Twajamahoro
 </div>

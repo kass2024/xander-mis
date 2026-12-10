@@ -18,7 +18,7 @@ declare(strict_types=1);
  *
  *    {{3}}
  *
- *    — Parrot MIS
+ *    — Xander MIS
  *
  * 2) Template internal name: pcvc_staff_task_utility_urgent
  *    Same category/type and same {{1}}{{2}}{{3}} order. Approved body example (yours may match this):
@@ -29,7 +29,7 @@ declare(strict_types=1);
  *
  *    {{3}}
  *
- *    Please review when you can. — Parrot MIS
+ *    Please review when you can. — Xander MIS
  *
  * Variable meaning (code sends in this order — Meta “sample” text is only for review, not what users see):
  *   {{1}} = staff display name (target row in admins)

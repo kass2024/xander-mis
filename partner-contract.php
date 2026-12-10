@@ -548,10 +548,10 @@ by and between:
   </div>
 </div>
 
-<p style="font-size:16px; font-weight:700; margin-bottom:8px;">1.2 Parrot Canada Visa Consultant Co. Ltd</p>
+<p style="font-size:16px; font-weight:700; margin-bottom:8px;">1.2 Xander Global Scholars Ltd</p>
 <p>
-<strong>Parrot Canada Visa Consultant Co. Ltd.</strong><br>
-Company Email: infos@visaconsultantcanada.ca<br>
+<strong>Xander Global Scholars Ltd.</strong><br>
+Company Email: info@xanderglobalscholars.com<br>
 Company Phone Number: +1 (438) 290-6688<br>
 Full address: Rwanda - Kigali<br>
 Town Center Building (near Simba Supermarket),<br>
@@ -615,7 +615,7 @@ Assist in application preparation<br>
 Provide pre-departure guidance<br>
 Maintain communication with applicants</p>
 
-<p><strong>5.2 Parrot Canada Visa Consultant Co. Ltd</strong><br>
+<p><strong>5.2 Xander Global Scholars Ltd</strong><br>
 Conduct initial document screening and eligibility assessment<br>
 Support university/college selection<br>
 Assist in securing admission offers<br>
@@ -629,7 +629,7 @@ Provide post-arrival support where applicable</p>
 
 <h3>6. FINANCIAL ARRANGEMENT</h3>
 <p>Both parties agree that each company retains the right to independently charge service fees to their respective students/clients based on their internal policies.</p>
-<p>Parrot Canada Visa Consultant Co. Ltd shall pay application service fees to Company Name upon successful issuance of an Offer Letter of Admission.</p>
+<p>Xander Global Scholars Ltd shall pay application service fees to Company Name upon successful issuance of an Offer Letter of Admission.</p>
 <p>The agreed university application fees are:</p>
 <ul>
 <li> Canada: 125 CAD per student</li>
@@ -707,10 +707,10 @@ Arbitration if necessary</p>
   </div>
 </div>
 
-<p><strong>Parrot Canada Visa Consultant Co. Ltd</strong><br>
+<p><strong>Xander Global Scholars Ltd</strong><br>
 Dr. Jean Pierre Twajamahoro<br>
 Owner & Managing Director<br>
-Company Email: infos@visaconsultantcanada.ca<br>
+Company Email: info@xanderglobalscholars.com<br>
 Company Phone Number: +1 (438) 290-6688<br>
 294 Rue Vezina App 202; Lasalle, Quebec H8R 3M9</p>
 
@@ -745,7 +745,7 @@ Date: <input type="date" id="sig_signed_date" style="width:60%; border:none; bor
 </div>
 
 <div>
-<p style="font-weight:700;margin-bottom:18px;font-size:16px;">For Parrot Canada Visa Consultant Co. Ltd</p>
+<p style="font-weight:700;margin-bottom:18px;font-size:16px;">For Xander Global Scholars Ltd</p>
 <div style="margin-bottom:18px;">
 Name: Dr. Jean Pierre Twajamahoro
 </div>

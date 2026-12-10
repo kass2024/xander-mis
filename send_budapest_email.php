@@ -47,7 +47,7 @@ try {
     $adminMail->Password = getenv('SMTP_PASSWORD') ?: 'Petero@1981';
     $adminMail->SMTPSecure = PHPMailer::ENCRYPTION_SMTPS;
     $adminMail->Port = 465;
-    $adminMail->setFrom('admission@visaconsultantcanada.com', 'Parrot-Canada');
+    $adminMail->setFrom('admission@visaconsultantcanada.com', 'Xander Global Scholars');
     $adminMail->addAddress('admission@visaconsultantcanada.com');
     $adminMail->isHTML(true);
     $adminMail->CharSet = 'UTF-8';
@@ -73,7 +73,7 @@ try {
             <li>Passport-Size Photo: <a href='$photo' target='_blank'>View</a></li>
             <li>Payment Proof: <a href='$payment' target='_blank'>View</a></li>
         </ul>
-        <p style='margin-top:15px; font-size:12px; color:#666;'>Parrot Canada Visa Consultant System</p>
+        <p style='margin-top:15px; font-size:12px; color:#666;'>Xander Global Scholars System</p>
     </div>";
 
     $adminMail->send();
@@ -92,7 +92,7 @@ try {
         $studentMail->Password = getenv('SMTP_PASSWORD') ?: 'Petero@1981';
         $studentMail->SMTPSecure = PHPMailer::ENCRYPTION_SMTPS;
         $studentMail->Port = 465;
-        $studentMail->setFrom('admission@visaconsultantcanada.com', 'Parrot-Canada');
+        $studentMail->setFrom('admission@visaconsultantcanada.com', 'Xander Global Scholars');
         $studentMail->addAddress($email, $fullName);
         $studentMail->isHTML(true);
         $studentMail->CharSet = 'UTF-8';
@@ -113,7 +113,7 @@ try {
             <p>Our admissions team will review your application and contact you shortly with further details.</p>
             <p>Warm regards,<br>
             <strong>Budapest Winter School Admissions Team</strong><br>
-            Parrot Canada Visa Consultant</p>
+            Xander Global Scholars</p>
         </div>";
         $studentMail->send();
     }

@@ -152,12 +152,6 @@ function xander_contract_stamp_asset_path(): string
 
         $root . '/contracts/employer-signature.jpeg',
 
-        $root . '/assets/signatures/xander-signature.png',
-
-        $root . '/admin/employer-signature.png',
-
-        $root . '/contracts/employer-signature.png',
-
     ];
 
     foreach ($candidates as $path) {

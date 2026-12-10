@@ -225,7 +225,7 @@ try {
     $mail->SMTPSecure = PHPMailer::ENCRYPTION_SMTPS;
     $mail->Port = 465;
 
-    $mail->setFrom('admission@visaconsultantcanada.com', 'Parrot Canada');
+    $mail->setFrom('admission@visaconsultantcanada.com', 'Xander Global Scholars');
     $mail->addAddress('admission@visaconsultantcanada.com');
     $mail->addAddress('ukipi2023@gmail.com');
     //$mail->addAddress('admission@dphu.ac.cd');
@@ -300,15 +300,15 @@ try {
         $studentMail->SMTPSecure = PHPMailer::ENCRYPTION_SMTPS;
         $studentMail->Port = 465;
 
-        $studentMail->setFrom('admission@visaconsultantcanada.com', 'Parrot Canada');
+        $studentMail->setFrom('admission@visaconsultantcanada.com', 'Xander Global Scholars');
         $studentMail->addAddress($email, $studentName);
         $studentMail->isHTML(true);
         $studentMail->Subject = "Confirmation de votre candidature";
         $studentMail->Body = "
             <p>Bonjour $studentName,</p>
             <p>Nous avons bien reçu votre formulaire. Notre équipe l'étudiera et vous contactera sous peu.</p>
-            <p>Merci d'avoir choisi Parrot Canada.</p>
-            <p><strong>L'équipe Parrot Canada</strong></p>
+            <p>Merci d'avoir choisi Xander Global Scholars.</p>
+            <p><strong>L'équipe Xander Global Scholars</strong></p>
         ";
         $studentMail->send();
     }

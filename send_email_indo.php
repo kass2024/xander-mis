@@ -24,7 +24,7 @@ function sendStudentEmail($data, $filePath) {
         $mail->CharSet = 'UTF-8';
 
         // ✅ Sender & Recipient
-        $mail->setFrom('admission@visaconsultantcanada.com', 'Indo European - Parrot App');
+        $mail->setFrom('admission@visaconsultantcanada.com', 'Indo European - Xander App');
         $mail->addAddress('ujeanmethode@gmail.com');
         $mail->addAddress('infos@visaconsultantcanada.com');
         // $mail->addAddress('europe@indoeuropean.in'); // optional extra recipient

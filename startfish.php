@@ -3,7 +3,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Parrot Canada Visa | Member Management</title>
+  <title>Xander Global Scholars | Member Management</title>
 
   <!-- CSS -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -62,8 +62,8 @@
 
   <!-- Header -->
   <div class="text-center mb-4">
-    <img src="logo1.png" alt="Parrot Canada Visa" class="brand-logo">
-    <h2 class="text-success fw-bold">Parrot Canada Visa Consultant Company</h2>
+    <img src="logo.png" alt="Xander Global Scholars" class="brand-logo">
+    <h2 class="text-success fw-bold">Xander Global Scholars</h2>
     <p class="text-muted mb-0">STARFISH MEMBER RECRUITMENT LIST</p>
   </div>
 

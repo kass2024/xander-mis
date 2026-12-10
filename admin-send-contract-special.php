@@ -123,8 +123,8 @@ try {
         <p style='margin-top:30px'>
             Kind regards,<br>
             <strong>Xander Global Scholars</strong><br>
-            <a href='mailto:infos@visaconsultantcanada.ca'>
-                infos@visaconsultantcanada.ca
+            <a href='mailto:info@xanderglobalscholars.com'>
+                info@xanderglobalscholars.com
             </a>
         </p>
 
