@@ -67,6 +67,22 @@ if (!$row) {
     exit;
 }
 
+try {
+    require_once __DIR__ . "/generate-contract-pdf.php";
+    $freshPath = generateContractPDF($contractId);
+    if ($freshPath !== '' && file_exists($freshPath)) {
+        $row['pdf_path'] = $freshPath;
+        $upd = $conn->prepare("UPDATE student_contracts SET pdf_path = ? WHERE id = ? LIMIT 1");
+        if ($upd) {
+            $upd->bind_param("si", $freshPath, $contractId);
+            $upd->execute();
+            $upd->close();
+        }
+    }
+} catch (Throwable $e) {
+    error_log('admin-send-contract fresh regenerate fallback for #' . $contractId . ': ' . $e->getMessage());
+}
+
 if (empty($row['pdf_path']) || !file_exists($row['pdf_path'])) {
     echo json_encode(['success' => false, 'error' => 'PDF file not found']);
     exit;

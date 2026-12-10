@@ -45,6 +45,27 @@ if (!$row || empty($row['pdf_path'])) {
 $pdfPath = $row['pdf_path'];
 
 /* ===============================
+   REGENERATE FRESH PDF WITH CURRENT BRANDING
+================================ */
+try {
+    require_once __DIR__ . "/generate-contract-pdf-special.php";
+    $freshPath = generateContractPDF($contractId);
+    if ($freshPath !== '' && file_exists($freshPath)) {
+        $pdfPath = $freshPath;
+        if ($pdfPath !== ($row['pdf_path'] ?? '')) {
+            $upd = $conn->prepare("UPDATE student_contracts_special SET pdf_path = ? WHERE id = ? LIMIT 1");
+            if ($upd) {
+                $upd->bind_param("si", $pdfPath, $contractId);
+                $upd->execute();
+                $upd->close();
+            }
+        }
+    }
+} catch (Throwable $e) {
+    error_log('admin-download-contract-special fresh regenerate fallback for #' . $contractId . ': ' . $e->getMessage());
+}
+
+/* ===============================
    FILE SAFETY
 ================================ */
 if (!file_exists($pdfPath)) {
