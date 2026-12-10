@@ -14,7 +14,7 @@ xander_contract_ensure_branding_assets();
 $clientName = trim((string) ($clientName ?? ''));
 $clientSignedDate = xander_pdf_date($clientSignedDate ?? '');
 $sigImg = (string) ($studentSignatureImg ?? '');
-$xanderHandSigB64 = xander_contract_signature_data_uri();
+$xanderHandSigB64 = xander_contract_hand_signature_data_uri();
 $xanderStampB64 = xander_contract_stamp_data_uri();
 $xanderSigDate = date('F j, Y');
 ?>

@@ -10,7 +10,7 @@ xander_contract_ensure_branding_assets();
 
 $sigStudentName = trim((string) ($sigStudentName ?? ''));
 $sigSignedDate = trim((string) ($sigSignedDate ?? ''));
-$xanderHandSigSrc = xander_contract_signature_web_src();
+$xanderHandSigSrc = xander_contract_hand_signature_web_src();
 $xanderStampSrc = xander_contract_stamp_web_src();
 $xanderSigDate = date('F j, Y');
 ?>

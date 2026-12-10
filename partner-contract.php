@@ -4,7 +4,7 @@ require_once __DIR__ . '/db.php';
 require_once __DIR__ . '/includes/contract_branding.php';
 xander_contract_ensure_branding_assets();
 $employerStampSrc = xander_contract_stamp_web_src();
-$employerHandSignatureSrc = xander_contract_signature_web_src();
+$employerHandSignatureSrc = xander_contract_hand_signature_web_src();
 
 if (!isset($conn) || $conn->connect_error) {
     http_response_code(500);
