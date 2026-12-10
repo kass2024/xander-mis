@@ -5,11 +5,13 @@
 /** @var string $sigStudentName */
 /** @var string $sigSignedDate */
 require_once __DIR__ . '/burundi_contract_assets.php';
+require_once __DIR__ . '/contract_branding.php';
+xander_contract_ensure_branding_assets();
 
 $sigStudentName = trim((string) ($sigStudentName ?? ''));
 $sigSignedDate = trim((string) ($sigSignedDate ?? ''));
-$burundiAssets = xander_burundi_contract_paths();
-$xanderSigSrc = xander_burundi_img_src($burundiAssets['signature'], false);
+$xanderHandSigSrc = xander_contract_signature_web_src();
+$xanderStampSrc = xander_contract_stamp_web_src();
 $xanderSigDate = date('F j, Y');
 ?>
 <h3 class="bc-h3">19. SIGNATURES</h3>
@@ -19,9 +21,12 @@ $xanderSigDate = date('F j, Y');
     <p>Name: Jean de Dieu Hakizimana</p>
     <p>Title: Owner / Managing Director</p>
     <p>Stamp/Signature:</p>
-    <div class="bc-xander-sig-wrap">
-      <?php if ($xanderSigSrc !== ''): ?>
-      <img src="<?= htmlspecialchars($xanderSigSrc, ENT_QUOTES, 'UTF-8') ?>" alt="Authorized signature" class="bc-xander-sig-img">
+    <div class="bc-xander-sig-wrap" style="display:flex; align-items:flex-end; gap:10px; flex-wrap:wrap;">
+      <?php if ($xanderHandSigSrc !== ''): ?>
+      <img src="<?= htmlspecialchars($xanderHandSigSrc, ENT_QUOTES, 'UTF-8') ?>" alt="Authorized signature" class="bc-xander-sig-img" style="max-height:90px; max-width:135px;">
+      <?php endif; ?>
+      <?php if ($xanderStampSrc !== ''): ?>
+      <img src="<?= htmlspecialchars($xanderStampSrc, ENT_QUOTES, 'UTF-8') ?>" alt="Company stamp" class="bc-xander-sig-img" style="max-height:100px; max-width:135px;">
       <?php endif; ?>
     </div>
     <p>Date: <?= htmlspecialchars($xanderSigDate, ENT_QUOTES, 'UTF-8') ?></p>

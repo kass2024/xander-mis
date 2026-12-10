@@ -91,8 +91,13 @@ function sendContract(form, btn){
     </a>
 </div>
 
+<div class="xgs-live-search-bar" style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 18px 0;">
+    <input type="search" id="contractLiveSearch" placeholder="Search by student name, email, or date..." autocomplete="off" style="flex:1 1 280px;max-width:440px;padding:10px 14px;border:1px solid #cbd5e1;border-radius:10px;font-size:14px;">
+    <span id="contractLiveSearchCount" style="font-size:13px;color:#475569;font-weight:500;"></span>
+</div>
+
 <div class="xgs-admin-table-wrap">
-<table class="xgs-admin-table">
+<table class="xgs-admin-table" id="contractsTable">
 <thead>
 <tr>
     <th>#</th>
@@ -173,11 +178,41 @@ function sendContract(form, btn){
 </tr>
 <?php endwhile; ?>
 
+<tr id="contractNoMatchRow" style="display:none;">
+    <td colspan="6" class="xgs-empty-state">
+        <strong>🔍 No matching contracts found</strong>
+        <p>Try a different student name, email, or date.</p>
+    </td>
+</tr>
 </tbody>
 </table>
 </div>
 
 </div>
+
+<script>
+(function () {
+    const input = document.getElementById('contractLiveSearch');
+    const countEl = document.getElementById('contractLiveSearchCount');
+    const table = document.getElementById('contractsTable');
+    const noMatch = document.getElementById('contractNoMatchRow');
+    if (!input || !table) return;
+    const rows = Array.from(table.querySelectorAll('tbody tr')).filter(r => r.id !== 'contractNoMatchRow' && !r.querySelector('.xgs-empty-state'));
+    function filter() {
+        const q = input.value.trim().toLowerCase();
+        let visible = 0;
+        rows.forEach(r => {
+            const ok = q === '' || (r.textContent || '').toLowerCase().includes(q);
+            r.style.display = ok ? '' : 'none';
+            if (ok) visible++;
+        });
+        if (noMatch) noMatch.style.display = (rows.length > 0 && visible === 0) ? '' : 'none';
+        if (countEl) countEl.textContent = rows.length === 0 ? '' : (q === '' ? `Showing ${rows.length} contracts` : `Showing ${visible} of ${rows.length} contracts`);
+    }
+    input.addEventListener('input', filter);
+    filter();
+})();
+</script>
 
 </body>
 </html>

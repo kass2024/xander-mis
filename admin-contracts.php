@@ -62,6 +62,55 @@ body { padding: 32px 20px; }
 .container { /* preserved for backward compatibility */ }
 .btn, .status, .actions, .alert, .alert-success, .alert-error,
 .empty-state, .loading, .header, .back-btn, table th, table td { /* will be styled by below */ }
+.xgs-live-search-bar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin: 0 0 18px 0;
+}
+.xgs-live-search-input-wrap {
+    position: relative;
+    flex: 1 1 280px;
+    max-width: 440px;
+}
+.xgs-live-search-input {
+    width: 100%;
+    padding: 10px 36px 10px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    font-size: 14px;
+    font-family: inherit;
+    color: #0f172a;
+    background: #ffffff;
+    outline: none;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    box-sizing: border-box;
+}
+.xgs-live-search-input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+.xgs-live-search-clear {
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none;
+    background: transparent;
+    color: #64748b;
+    font-size: 18px;
+    line-height: 1;
+    cursor: pointer;
+    padding: 4px 6px;
+    display: none;
+}
+.xgs-live-search-clear:hover { color: #0f172a; }
+.xgs-live-search-count {
+    font-size: 13px;
+    color: #475569;
+    font-weight: 500;
+}
 </style>
 </head>
 
@@ -90,8 +139,21 @@ body { padding: 32px 20px; }
 </div>
 <?php endif; ?>
 
+<div class="xgs-live-search-bar">
+    <div class="xgs-live-search-input-wrap">
+        <input type="search"
+               id="contractLiveSearch"
+               class="xgs-live-search-input"
+               placeholder="Search by ID, student name, email, or date..."
+               autocomplete="off"
+               aria-label="Search signed contracts">
+        <button type="button" id="contractLiveSearchClear" class="xgs-live-search-clear" title="Clear search" aria-label="Clear search">×</button>
+    </div>
+    <span id="contractLiveSearchCount" class="xgs-live-search-count"></span>
+</div>
+
 <div class="table-responsive xgs-admin-table-wrap">
-<table class="xgs-admin-table">
+<table class="xgs-admin-table" id="contractsTable">
 <thead>
 <tr>
     <th>#</th>
@@ -177,11 +239,62 @@ body { padding: 32px 20px; }
 </tr>
 <?php endwhile; ?>
 
+<tr id="contractNoMatchRow" style="display:none;">
+    <td colspan="7" class="empty-state xgs-empty-state">
+        <strong>🔍 No matching contracts found</strong>
+        <p>Try a different student name, email, ID, or date.</p>
+    </td>
+</tr>
+
 </tbody>
 </table>
 </div>
 
 </div>
+
+<script>
+(function initContractLiveSearch() {
+    const input = document.getElementById('contractLiveSearch');
+    const clearBtn = document.getElementById('contractLiveSearchClear');
+    const countEl = document.getElementById('contractLiveSearchCount');
+    const table = document.getElementById('contractsTable');
+    const noMatchRow = document.getElementById('contractNoMatchRow');
+    if (!input || !table) return;
+
+    const getRows = () => Array.from(table.querySelectorAll('tbody tr[id^="contract-row-"]'));
+
+    function applyFilter() {
+        const q = input.value.trim().toLowerCase();
+        const rows = getRows();
+        let visible = 0;
+
+        rows.forEach((row) => {
+            const text = (row.textContent || '').toLowerCase();
+            const match = q === '' || text.includes(q);
+            row.style.display = match ? '' : 'none';
+            if (match) visible++;
+        });
+
+        if (clearBtn) clearBtn.style.display = q !== '' ? 'block' : 'none';
+        if (noMatchRow) noMatchRow.style.display = (rows.length > 0 && visible === 0) ? '' : 'none';
+        if (countEl) {
+            countEl.textContent = rows.length === 0
+                ? ''
+                : (q === '' ? `Showing ${rows.length} contract${rows.length === 1 ? '' : 's'}` : `Showing ${visible} of ${rows.length} contracts`);
+        }
+    }
+
+    input.addEventListener('input', applyFilter);
+    if (clearBtn) {
+        clearBtn.addEventListener('click', () => {
+            input.value = '';
+            applyFilter();
+            input.focus();
+        });
+    }
+    applyFilter();
+})();
+</script>
 
 <script>
 // Production-ready sendContract function with improved error handling

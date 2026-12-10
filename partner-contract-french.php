@@ -4,6 +4,7 @@ require_once __DIR__ . '/db.php';
 require_once __DIR__ . '/includes/contract_branding.php';
 xander_contract_ensure_branding_assets();
 $employerStampSrc = xander_contract_stamp_web_src();
+$employerHandSignatureSrc = xander_contract_signature_web_src();
 
 if (!isset($conn) || $conn->connect_error) {
     http_response_code(500);
@@ -797,7 +798,7 @@ Nom : Dr Jean Pierre Twajamahoro
 Fonction : Propriétaire & Directeur Général
 </div>
 <div style="margin-bottom:18px;">
-Signature : <img src="<?= htmlspecialchars($employerStampSrc, ENT_QUOTES, 'UTF-8') ?>" alt="Signature de l'Employeur" style="max-height:90px; border-bottom:1px solid #000; padding-bottom:5px;">
+Signature : <span style="display:inline-flex; align-items:flex-end; gap:10px; border-bottom:1px solid #000; padding-bottom:5px; vertical-align:bottom;"><img src="<?= htmlspecialchars($employerHandSignatureSrc, ENT_QUOTES, 'UTF-8') ?>" alt="Signature autorisée" style="max-height:85px; max-width:130px; display:block;"><img src="<?= htmlspecialchars($employerStampSrc, ENT_QUOTES, 'UTF-8') ?>" alt="Cachet de l'entreprise" style="max-height:95px; max-width:130px; display:block;"></span>
 </div>
 <div>
 Date : <span id="parrot_date">_________________________</span>

@@ -8,12 +8,14 @@ declare(strict_types=1);
 
 require_once __DIR__ . '/contract_pdf_helpers.php';
 require_once __DIR__ . '/burundi_contract_assets.php';
+require_once __DIR__ . '/contract_branding.php';
+xander_contract_ensure_branding_assets();
 
 $clientName = trim((string) ($clientName ?? ''));
 $clientSignedDate = xander_pdf_date($clientSignedDate ?? '');
 $sigImg = (string) ($studentSignatureImg ?? '');
-$burundiAssets = xander_burundi_contract_paths();
-$xanderSigB64 = xander_burundi_img_src($burundiAssets['signature'], true);
+$xanderHandSigB64 = xander_contract_signature_data_uri();
+$xanderStampB64 = xander_contract_stamp_data_uri();
 $xanderSigDate = date('F j, Y');
 ?>
 <h3 class="bc-h3">19. SIGNATURES</h3>
@@ -24,8 +26,15 @@ $xanderSigDate = date('F j, Y');
     <p>Name: Jean de Dieu Hakizimana</p>
     <p>Title: Owner / Managing Director</p>
     <p>Stamp/Signature:</p>
-    <?php if ($xanderSigB64 !== ''): ?>
-    <img src="<?= $xanderSigB64 ?>" alt="Authorized signature" class="pdf-sig-img pdf-xander-sig-img">
+    <?php if ($xanderHandSigB64 !== '' || $xanderStampB64 !== ''): ?>
+    <div style="display:flex; align-items:flex-end; gap:8pt;">
+      <?php if ($xanderHandSigB64 !== ''): ?>
+      <img src="<?= $xanderHandSigB64 ?>" alt="Authorized signature" class="pdf-sig-img pdf-xander-sig-img" style="max-height:3.2cm; max-width:3.6cm;">
+      <?php endif; ?>
+      <?php if ($xanderStampB64 !== ''): ?>
+      <img src="<?= $xanderStampB64 ?>" alt="Company stamp" class="pdf-sig-img pdf-xander-sig-img" style="max-height:3.4cm; max-width:3.6cm;">
+      <?php endif; ?>
+    </div>
     <?php else: ?>
     <p class="pdf-sig-line">_________________________</p>
     <?php endif; ?>
